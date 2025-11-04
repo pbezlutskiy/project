@@ -1,0 +1,21 @@
+2025-11-04 18:32:11,148 - WARNING - Tinkoff news source недоступен: cannot import name 'TinkoffNewsSource' from 'modules.news_sources.tinkoff_news' (d:\Documents\PythonScripts\project\Beckap\modules\news_sources\tinkoff_news.py)
+2025-11-04 18:32:11,206 - ERROR - Ошибка анализа SBER: name 'random' is not defined
+2025-11-04 18:32:11,206 - ERROR - Ошибка анализа GAZP: name 'random' is not defined
+2025-11-04 18:32:11,206 - ERROR - Ошибка анализа LKOH: name 'random' is not defined
+2025-11-04 18:32:11,206 - ERROR - Ошибка анализа ROSN: name 'random' is not defined
+2025-11-04 18:32:11,206 - ERROR - Ошибка анализа VTBR: name 'random' is not defined
+2025-11-04 18:32:11,207 - ERROR - Ошибка анализа YNDX: name 'random' is not defined
+2025-11-04 18:53:55,353 - WARNING - Tinkoff news source недоступен: cannot import name 'TinkoffNewsSource' from 'modules.news_sources.tinkoff_news' (d:\Documents\PythonScripts\project\Beckap\modules\news_sources\tinkoff_news.py)
+2025-11-04 18:53:55,403 - ERROR - Ошибка анализа SBER: name 'random' is not defined
+2025-11-04 18:53:55,403 - ERROR - Ошибка анализа GAZP: name 'random' is not defined
+2025-11-04 18:53:55,403 - ERROR - Ошибка анализа LKOH: name 'random' is not defined
+2025-11-04 18:53:55,403 - ERROR - Ошибка анализа ROSN: name 'random' is not defined
+2025-11-04 18:53:55,404 - ERROR - Ошибка анализа VTBR: name 'random' is not defined
+2025-11-04 18:53:55,404 - ERROR - Ошибка анализа YNDX: name 'random' is not defined
+2025-11-04 22:57:15,578 - WARNING - Tinkoff news source недоступен: cannot import name 'TinkoffNewsSource' from 'modules.news_sources.tinkoff_news' (d:\Documents\PythonScripts\project\Beckap\modules\news_sources\tinkoff_news.py)
+2025-11-04 22:57:15,648 - ERROR - Ошибка анализа SBER: name 'random' is not defined
+2025-11-04 22:57:15,648 - ERROR - Ошибка анализа GAZP: name 'random' is not defined
+2025-11-04 22:57:15,648 - ERROR - Ошибка анализа LKOH: name 'random' is not defined
+2025-11-04 22:57:15,648 - ERROR - Ошибка анализа ROSN: name 'random' is not defined
+2025-11-04 22:57:15,648 - ERROR - Ошибка анализа VTBR: name 'random' is not defined
+2025-11-04 22:57:15,648 - ERROR - Ошибка анализа YNDX: name 'random' is not defined
